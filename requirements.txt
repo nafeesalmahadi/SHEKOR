@@ -1,0 +1,19 @@
+# Python packages used by notebooks/ArcoBengalNAM.ipynb.
+# The reported results were produced on Kaggle (two T4 GPUs) with the package versions of that runtime.
+numpy
+pandas
+scipy
+scikit-learn
+torch
+transformers
+peft
+accelerate
+sentencepiece
+protobuf
+bitsandbytes   # optional: 4-bit loading for the Qwen3-8B prompting run
+spacy
+networkx
+rdflib
+plotly
+kaleido
+ipython

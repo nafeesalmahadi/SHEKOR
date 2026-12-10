@@ -1,0 +1,286 @@
+﻿Id,event_id,event_en,start,end,region,mode,period,patterns
+1,EV001,Wari-Bateshwar early urban settlement,-450,-100,Bangladesh,Cultural,Ancient (<600),উয়ারী|উয়ারি|ওয়ারী|বটেশ্বর
+2,EV002,Chandraketugarh early historic site,-300,300,West Bengal,Cultural,Ancient (<600),চন্দ্রকেতুগড়
+3,EV003,Mahasthangarh / Pundranagara,-300,1200,Bangladesh,Political,Ancient (<600),মহাস্থান|পুণ্ড্রনগর
+4,EV004,Pandu Rajar Dhibi chalcolithic site,-2000,-700,West Bengal,Cultural,Ancient (<600),পাণ্ডু\s*রাজার\s*ঢিবি|পান্ডুরাজার\s*ঢিবি
+5,EV005,Gangaridai and Alexander’s campaign,-326,-326,Bengal,Political,Ancient (<600),গঙ্গারিডি|গঙ্গাহৃদি|গঙ্গারিডাই|আলেকজা(ন্ডার|ণ্ডার|ন্দার)
+6,EV006,Mauryan rule over Bengal,-322,-185,Bengal,Political,Ancient (<600),মৌর্য
+7,EV007,Gupta rule over Bengal,320,550,Bengal,Political,Ancient (<600),গুপ্ত\s*(সাম্রাজ্য|যুগ|আমল|রাজ|শাসন|বংশ)|গুপ্তযুগ
+8,EV008,"Kingdoms of Vanga, Samatata and Harikela",300,900,Bengal,Political,Ancient (<600),সমতট|হরিকেল|বঙ্গরাজ্য|বঙ্গ\s*রাজ্য
+9,EV009,Shashanka of Gauda,590,625,Bengal,Political,Ancient (<600),শশাঙ্ক
+10,EV010,Xuanzang’s visit to Bengal,638,640,Bengal,Cultural,Early medieval (600–1199),হিউয়েন[\s-]*সাং|হিউয়েন[\s-]*সাঙ|হিউয়েন সাং|জুয়ানজাং|ইউয়ান\s*চোয়াং
+11,EV011,Matsyanyaya (period of anarchy),650,750,Bengal,Political,Early medieval (600–1199),মাৎস্যন্যায়|মাৎস্য\s*ন্যায়|মাৎসন্যায়
+12,EV012,Election of Gopala and founding of the Pala dynasty,750,750,Bengal,Political,Early medieval (600–1199),গোপাল(দেব)?\s*(নির্বাচিত|রাজা|সিংহাসন)|পাল\s*(বংশ|রাজবংশ)ের\s*প্রতিষ্ঠা
+13,EV013,Pala dynasty,750,1161,Bengal,Political,Early medieval (600–1199),পাল\s*(বংশ|রাজবংশ|যুগ|আমল|রাজা|সাম্রাজ্য|শাসন)|পালযুগ|পালরাজ
+14,EV014,Dharmapala and Somapura (Paharpur) Mahavihara,780,810,Bangladesh,Religious,Early medieval (600–1199),সোমপুর|পাহাড়পুর
+15,EV015,Vikramashila Mahavihara,800,1200,Bihar/Bengal,Cultural,Early medieval (600–1199),বিক্রমশীল|বিক্রমশিলা
+16,EV016,Jagaddala Mahavihara,1090,1200,Bangladesh,Religious,Early medieval (600–1199),জগদ্দল
+17,EV017,Atisha Dipankara goes to Tibet,1040,1042,Bengal/Tibet,Religious,Early medieval (600–1199),অতীশ|দীপঙ্কর
+18,EV018,Chola raid on Bengal (Rajendra Chola),1021,1025,Bengal,Political,Early medieval (600–1199),রাজেন্দ্র\s*চোল|চোল\s*(আক্রমণ|অভিযান)
+19,EV019,"Kaibarta revolt (Divya, Bhima)",1070,1080,Varendra,Political,Early medieval (600–1199),কৈবর্ত\s*(বিদ্রোহ|বিপ্লব)|দিব্য(ক|োক)|বরেন্দ্র\s*বিদ্রোহ
+20,EV020,Ramacharita of Sandhyakar Nandi,1120,1130,Bengal,Cultural,Early medieval (600–1199),রামচরিত
+21,EV021,Chandra and Varman dynasties of East Bengal,900,1150,Bangladesh,Political,Early medieval (600–1199),চন্দ্র\s*(বংশ|রাজবংশ)|বর্মণ\s*(বংশ|রাজবংশ)
+22,EV022,Sena dynasty,1097,1225,Bengal,Political,Early medieval (600–1199),সেন\s*(বংশ|রাজবংশ|যুগ|আমল|রাজা|শাসন)|সেনরাজ|বল্লাল\s*সেন|লক্ষ্মণ\s*সেন|লক্ষণসেন|বিজয়\s*সেন
+23,EV023,Jayadeva’s Gita Govinda,1150,1200,Bengal,Cultural,Early medieval (600–1199),গীতগোবিন্দ|জয়দেব
+24,EV024,Charyapada (Old Bengali),900,1200,Bengal,Cultural,Early medieval (600–1199),চর্যা
+25,EV025,Bakhtiyar Khalji’s conquest of Nadia/Gauda,1204,1205,Bengal,Political,Medieval / Sultanate (1200–1499),বখতিয়ার|বখত্‌য়ার|বখতিয়ার
+26,EV026,Shah Jalal in Sylhet,1303,1303,Sylhet,Religious,Medieval / Sultanate (1200–1499),শাহ\s*জালাল|শাহজালাল
+27,EV027,Independent Bengal Sultanate (Ilyas Shahi),1338,1538,Bengal,Political,Medieval / Sultanate (1200–1499),ইলিয়াস\s*শাহ|ইলিয়াসশাহ|ফখরুদ্দীন\s*মুবারক|সুলতানি\s*আমল|বাংলার\s*সুলতান
+28,EV028,Adina Mosque,1374,1375,Pandua,Cultural,Medieval / Sultanate (1200–1499),আদিনা
+29,EV029,Ghiyasuddin Azam Shah and Ming China contacts,1390,1411,Bengal,Political,Medieval / Sultanate (1200–1499),গিয়াসউদ্দীন\s*আজম|গিয়াসুদ্দিন\s*আজম|আজম\s*শাহ|চেং\s*হো|মিং
+30,EV030,Raja Ganesha and Jalaluddin,1414,1433,Bengal,Political,Medieval / Sultanate (1200–1499),রাজা\s*গণেশ|জালালুদ্দীন\s*মুহম্মদ|যদু
+31,EV031,Khan Jahan Ali and Bagerhat (Sixty Dome Mosque),1440,1459,Bagerhat,Religious,Medieval / Sultanate (1200–1499),খান\s*জাহান|খানজাহান|ষাট\s*গম্বুজ|ষাটগম্বুজ
+32,EV032,Krittivasi Ramayana,1400,1500,Bengal,Cultural,Medieval / Sultanate (1200–1499),কৃত্তিবাস
+33,EV033,Husain Shahi dynasty (Alauddin Husain Shah),1494,1538,Bengal,Political,Medieval / Sultanate (1200–1499),হোসেন\s*শাহ|হুসেন\s*শাহ|হুসেনশাহ|হোসেনশাহ|নুসরত\s*শাহ
+34,EV034,Chaitanya and Gaudiya Vaishnavism,1486,1534,Bengal,Religious,Medieval / Sultanate (1200–1499),চৈতন্য
+35,EV035,Portuguese at Chittagong and Hooghly,1517,1632,Bengal,Economic,Early modern / Mughal (1500–1699),পর্তুগি|পর্তুগীজ|ফিরিঙ্গি
+36,EV036,Sher Shah Suri,1538,1545,Bengal,Political,Early modern / Mughal (1500–1699),শের\s*শাহ|শেরশাহ
+37,EV037,Mughal conquest of Bengal (Battle of Tukaroi/Rajmahal),1575,1576,Bengal,Political,Early modern / Mughal (1500–1699),তুকারই|রাজমহলের\s*যুদ্ধ|আকবর
+38,EV038,"Baro-Bhuiyans (Isa Khan, Musa Khan)",1576,1611,East Bengal,Political,Early modern / Mughal (1500–1699),বারো\s*ভূঁইয়া|বারভূঁইয়া|বারো\s*ভুঁইয়া|ঈসা\s*খাঁ|ঈশা\s*খাঁ|মুসা\s*খাঁ
+39,EV039,Pratapaditya and Kedar Ray,1590,1612,Jessore/Bikrampur,Political,Early modern / Mughal (1500–1699),প্রতাপাদিত্য|কেদার\s*রায়
+40,EV040,Islam Khan makes Dhaka (Jahangirnagar) the capital,1608,1610,Dhaka,Political,Early modern / Mughal (1500–1699),ইসলাম\s*খা|জাহাঙ্গীরনগর
+41,EV041,Mukundaram’s Chandimangal,1590,1600,Bengal,Cultural,Early modern / Mughal (1500–1699),মুকুন্দ(রাম)?|চণ্ডীমঙ্গল
+42,EV042,"Arakanese court poetry (Alaol, Daulat Qazi)",1620,1680,Arakan/Chittagong,Cultural,Early modern / Mughal (1500–1699),আলাওল|দৌলত\s*কাজী|রোসাঙ্গ|পদ্মাবতী
+43,EV043,Mog/Arakanese and Portuguese raids,1580,1666,Lower Bengal,Political,Early modern / Mughal (1500–1699),মগ(দের)?\s*(দস্যু|অত্যাচার|আক্রমণ)|মগ\s*দস্যু|হার্মাদ
+44,EV044,Shaista Khan captures Chittagong from Arakan,1666,1666,Chittagong,Political,Early modern / Mughal (1500–1699),শায়েস্তা\s*খা|শায়েস্তা\s*খান|চট্টগ্রাম\s*(জয়|বিজয়|দখল)
+45,EV045,English factory at Hooghly,1651,1651,Hooghly,Economic,Early modern / Mughal (1500–1699),হুগলিতে.*কুঠি|হুগলি\s*কুঠি
+46,EV046,Founding of Calcutta by Job Charnock,1690,1690,Calcutta,Political,Early modern / Mughal (1500–1699),জব\s*চার্নক|চার্ণক|সুতানুটি
+47,EV047,Murshid Quli Khan and Murshidabad as capital,1700,1727,Bengal,Political,18th c.,মুর্শিদকুলি|মুরশিদকুলি|মুর্শিদ\s*কুলি
+48,EV048,Alivardi Khan,1740,1756,Bengal,Political,18th c.,আলিবর্দি|আলীবর্দী|আলিবর্দী
+49,EV049,Bargi (Maratha) raids,1741,1751,West Bengal,Political,18th c.,বর্গি|বর্গী
+50,EV050,Battle of Plassey,1757,1757,Plassey,Political,18th c.,পলাশী|পলাশি
+51,EV051,Mir Qasim and Battle of Buxar,1763,1764,Bengal/Bihar,Political,18th c.,বক্সার|মীর\s*কা(শি|সি)ম|মীরকাসিম|মীরকাশেম|মীর\s*কাশেম
+52,EV052,Grant of the Diwani to the Company,1765,1765,Bengal,Economic,18th c.,দেওয়ানি|দেওয়ানী|দীউয়ানি
+53,EV053,Great Bengal Famine (Chhiattorer Monnontor),1770,1770,Bengal,Economic,18th c.,ছিয়াত্তরের\s*মন্বন্তর|১১৭৬|১৭৭০
+54,EV054,Sannyasi-Fakir rebellion,1763,1800,North Bengal,Political,18th c.,সন্ন্যাসী\s*(ও\s*ফকির\s*)?বিদ্রোহ|ফকির\s*(বিদ্রোহ|মজনু)|মজনু\s*শাহ|ভবানী\s*পাঠক
+55,EV055,"Warren Hastings, Regulating Act",1772,1785,Bengal,Political,18th c.,হেস্টিংস
+56,EV056,Halhed’s Bengali grammar,1778,1778,Hooghly,Cultural,18th c.,হ্যালহেড|হালহেড
+57,EV057,Asiatic Society founded,1784,1784,Calcutta,Cultural,18th c.,এশিয়াটিক\s*সোসাইটি
+58,EV058,Permanent Settlement,1793,1793,Bengal,Economic,18th c.,চিরস্থায়ী\s*বন্দোবস্ত
+59,EV059,Serampore Mission and press,1800,1837,Serampore,Cultural,19th c.,শ্রীরামপুর\s*(মিশন|প্রেস|কলেজ)|কেরী|কেরি
+60,EV060,Fort William College,1800,1854,Calcutta,Cultural,19th c.,ফোর্ট\s*উইলিয়া?ম\s*কলেজ
+61,EV061,Hindu College founded,1817,1817,Calcutta,Cultural,19th c.,হিন্দু\s*কলেজ
+62,EV062,Raja Rammohan Roy and Brahmo Samaj,1815,1833,Calcutta,Religious,19th c.,রামমোহন|ব্রাহ্ম\s*সমাজ|ব্রাহ্মসমাজ
+63,EV063,Abolition of Sati,1829,1829,Bengal,Social,19th c.,সতীদাহ|সহমরণ
+64,EV064,Young Bengal and Derozio,1826,1843,Calcutta,Cultural,19th c.,ডিরোজিও|ইয়ং\s*বেঙ্গল
+65,EV065,Titumir’s rebellion (Basherkella),1831,1831,Barasat,Political,19th c.,তিতুমীর|বাঁশের\s*কেল্লা
+66,EV066,"Faraizi movement (Haji Shariatullah, Dudu Miyan)",1818,1860,East Bengal,Religious,19th c.,ফরায়েজী|ফরাজী|ফরায়েজি|শরীয়তউল্লাহ|দুদু\s*মিয়া
+67,EV067,Macaulay’s Minute and English education,1835,1835,India,Cultural,19th c.,মেকলে
+68,EV068,Santal Hul (rebellion),1855,1856,Rajmahal hills,Political,19th c.,সাঁওতাল\s*(বিদ্রোহ|হুল)|সিধু|কানু
+69,EV069,Widow Remarriage Act,1856,1856,Bengal,Social,19th c.,বিধবা\s*বিবাহ|বিধবাবিবাহ
+70,EV070,Revolt of 1857 in Bengal,1857,1858,Bengal,Political,19th c.,সিপাহি\s*বিদ্রোহ|সিপাহী\s*বিদ্রোহ|মহাবিদ্রোহ
+71,EV071,University of Calcutta founded,1857,1857,Calcutta,Cultural,19th c.,কলকাতা\s*বিশ্ববিদ্যালয়|কলিকাতা\s*বিশ্ববিদ্যালয়
+72,EV072,Indigo revolt and Nil Darpan,1859,1862,Nadia/Jessore,Political,19th c.,নীল\s*বিদ্রোহ|নীলবিদ্রোহ|নীলদর্পণ|নীল\s*দর্পণ|নীলকর
+73,EV073,Michael Madhusudan’s Meghnadbadh Kavya,1861,1861,Calcutta,Cultural,19th c.,মেঘনাদবধ|মধুসূদন
+74,EV074,Bankim Chandra and Bangadarshan,1872,1882,Bengal,Cultural,19th c.,বঙ্গদর্শন|আনন্দমঠ|বঙ্কিম
+75,EV075,Pabna peasant uprising,1873,1873,Pabna/Sirajganj,Political,19th c.,পাবনা(র)?\s*(কৃষক)?\s*বিদ্রোহ|সিরাজগঞ্জের\s*কৃষক
+76,EV076,Vernacular Press Act,1878,1878,India,Political,19th c.,ভার্নাকুলার\s*প্রেস|দেশীয়\s*ভাষা\s*সংবাদপত্র\s*আইন
+77,EV077,Ilbert Bill controversy,1883,1884,Calcutta,Political,19th c.,ইলবার্ট
+78,EV078,Bengal Tenancy Act,1885,1885,Bengal,Economic,19th c.,প্রজাস্বত্ব\s*আইন|প্রজাস্বত্ব\s*বিষয়ক\s*আইন
+79,EV079,Indian National Congress founded,1885,1885,India,Political,19th c.,জাতীয়\s*কংগ্রেস|কংগ্রেস\s*প্রতিষ্ঠা
+80,EV080,Vivekananda at the Parliament of Religions,1893,1893,Chicago/Bengal,Religious,19th c.,বিবেকানন্দ
+81,EV081,Lalon Fakir and the Baul tradition,1774,1890,Kushtia,Religious,18th c.,লালন|বাউল
+82,EV082,Railways in Bengal,1854,1900,Bengal,Economic,19th c.,রেলপথ|রেললাইন|রেলওয়ে|রেলগাড়ি
+83,EV083,Tea plantations in Sylhet/Assam,1854,1947,Sylhet,Economic,19th c.,চা\s*বাগান|চা-বাগান|চাবাগান
+84,EV084,Jute economy,1850,1990,Bengal,Economic,19th c.,পাট(কল|শিল্প|চাষ)?(?![ঀ-৿])
+85,EV085,Partition of Bengal,1905,1905,Bengal,Political,20th c. to 1947,বঙ্গভঙ্গ|বঙ্গ-ভঙ্গ|বঙ্গবিভাগ
+86,EV086,Swadeshi movement,1905,1911,Bengal,Political,20th c. to 1947,স্বদেশী|স্বদেশি
+87,EV087,All-India Muslim League founded at Dhaka,1906,1906,Dhaka,Political,20th c. to 1947,মুসলিম\s*লীগ|মুসলিম\s*লিগ|মোসলেম\s*লীগ
+88,EV088,Alipore bomb case,1908,1909,Calcutta,Political,20th c. to 1947,আলিপুর\s*বোমা|মানিকতলা\s*বোমা|ক্ষুদিরাম
+89,EV089,Annulment of the Partition,1911,1911,Bengal,Political,20th c. to 1947,বঙ্গভঙ্গ\s*রদ
+90,EV090,Tagore’s Nobel Prize,1913,1913,Bengal,Cultural,20th c. to 1947,নোবেল
+91,EV091,Dhaka University founded,1921,1921,Dhaka,Cultural,20th c. to 1947,ঢাকা\s*বিশ্ববিদ্যালয়
+92,EV092,Bengal Pact (C. R. Das),1923,1923,Bengal,Political,20th c. to 1947,বেঙ্গল\s*প্যাক্ট|বঙ্গীয়\s*চুক্তি
+93,EV093,Kazi Nazrul Islam,1919,1942,Bengal,Cultural,20th c. to 1947,নজরুল
+94,EV094,"Chittagong Armoury Raid (Surya Sen, Pritilata)",1930,1934,Chittagong,Political,20th c. to 1947,অস্ত্রাগার\s*(লুণ্ঠন|দখল|আক্রমণ)|সূর্য\s*সেন|মাস্টারদা|প্রীতিলতা
+95,EV095,Krishak Praja Party and 1937 election,1936,1937,Bengal,Political,20th c. to 1947,কৃষক\s*প্রজা\s*(পার্টি|সমিতি)|প্রজা\s*পার্টি|১৯৩৭\s*সালের\s*নির্বাচন
+96,EV096,Lahore Resolution,1940,1940,Lahore/Bengal,Political,20th c. to 1947,লাহোর\s*প্রস্তাব
+97,EV097,Quit India and the Tamluk national government,1942,1944,Midnapore,Political,20th c. to 1947,ভারত\s*ছাড়|আগস্ট\s*আন্দোলন|তাম্রলিপ্ত\s*জাতীয়\s*সরকার|মাতঙ্গিনী
+98,EV098,Subhas Chandra Bose and the INA,1941,1945,Bengal,Political,20th c. to 1947,সুভাষ|নেতাজী|নেতাজি|আজাদ\s*হিন্দ
+99,EV099,Bengal Famine of 1943 (Panchasher Monnontor),1943,1944,Bengal,Economic,20th c. to 1947,পঞ্চাশের\s*মন্বন্তর|তেতাল্লিশের\s*মন্বন্তর|১৯৪৩\s*সালের\s*দুর্ভিক্ষ|১৩৫০\s*সালের\s*দুর্ভিক্ষ
+100,EV100,Tebhaga movement,1946,1947,Bengal,Economic,20th c. to 1947,তেভাগা|তে-ভাগা
+101,EV101,Direct Action Day / Great Calcutta Killings,1946,1946,Calcutta,Political,20th c. to 1947,প্রত্যক্ষ\s*সংগ্রাম|কলকাতা(র)?\s*দাঙ্গা
+102,EV102,Noakhali riots,1946,1946,Noakhali,Political,20th c. to 1947,নোয়াখালি|নোয়াখালী
+103,EV103,United Bengal plan (Suhrawardy–Sarat Bose),1947,1947,Bengal,Political,1947–1971,অখণ্ড\s*(স্বাধীন\s*)?বাংলা|সার্বভৌম\s*বাংলা|সভারেন\s*বেঙ্গল
+104,EV104,Sylhet referendum,1947,1947,Sylhet,Political,1947–1971,সিলেট\s*গণভোট|শ্রীহট্ট\s*গণভোট|গণভোট
+105,EV105,Partition of 1947 and Radcliffe Line,1947,1947,Bengal,Political,1947–1971,দেশভাগ|দেশবিভাগ|দেশ-ভাগ|র‍্যাডক্লিফ|র্যাডক্লিফ|১৯৪৭
+106,EV106,Language Movement (21 February 1952),1948,1952,East Bengal,Political,1947–1971,ভাষা\s*আন্দোলন|ভাষা-আন্দোলন|একুশে\s*ফেব্রুয়ারি|রাষ্ট্রভাষা
+107,EV107,United Front election victory,1954,1954,East Bengal,Political,1947–1971,যুক্তফ্রন্ট
+108,EV108,Bangla Academy founded,1955,1955,Dhaka,Cultural,1947–1971,বাংলা\s*একাডেমি
+109,EV109,Martial law of Ayub Khan,1958,1969,Pakistan,Political,1947–1971,আইয়ুব|সামরিক\s*শাসন
+110,EV110,Kaptai Dam and Chakma displacement,1960,1964,Chittagong Hill Tracts,Economic,1947–1971,কাপ্তাই
+111,EV111,Six-Point Programme,1966,1966,East Pakistan,Political,1947–1971,ছয়\s*দফা|৬\s*দফা|ছয়-দফা
+112,EV112,Agartala Conspiracy Case,1968,1969,East Pakistan,Political,1947–1971,আগরতলা
+113,EV113,1969 mass uprising,1969,1969,East Pakistan,Political,1947–1971,ঊনসত্তরের\s*গণঅভ্যুত্থান|উনসত্তরের|১৯৬৯\s*সালের\s*গণ
+114,EV114,Bhola cyclone and 1970 election,1970,1970,East Pakistan,Political,1947–1971,১৯৭০\s*সালের\s*(নির্বাচন|ঘূর্ণিঝড়)|ভোলা\s*ঘূর্ণিঝড়|সত্তরের\s*নির্বাচন
+115,EV115,7 March speech,1971,1971,Dhaka,Political,1947–1971,৭ই\s*মার্চ|সাতই\s*মার্চ|৭\s*মার্চ
+116,EV116,Operation Searchlight / 25–26 March,1971,1971,Dhaka,Political,1947–1971,অপারেশন\s*সার্চলাইট|২৫\s*মার্চ|২৬\s*মার্চ|পঁচিশে\s*মার্চ
+117,EV117,Mujibnagar Government,1971,1971,Meherpur,Political,1947–1971,মুজিবনগর
+118,EV118,Liberation War of Bangladesh,1971,1971,Bangladesh,Political,1947–1971,মুক্তিযুদ্ধ|মুক্তিযোদ্ধা|মুক্তিবাহিনী|স্বাধীনতা\s*যুদ্ধ
+119,EV119,Razakars and Al-Badr,1971,1971,Bangladesh,Political,1947–1971,রাজাকার|আল[\s-]*বদর|আলবদর|আল[\s-]*শামস
+120,EV120,Killing of intellectuals (14 December),1971,1971,Dhaka,Political,1947–1971,বুদ্ধিজীবী\s*হত্যা|শহীদ\s*বুদ্ধিজীবী|১৪\s*ডিসেম্বর
+121,EV121,Surrender of 16 December 1971,1971,1971,Dhaka,Political,1947–1971,১৬\s*ডিসেম্বর|বিজয়\s*দিবস|আত্মসমর্পণ
+122,EV122,Refugee influx and colonies in West Bengal,1947,1971,West Bengal,Social,1947–1971,উদ্বাস্তু|শরণার্থী
+123,EV123,Food movement in West Bengal,1959,1966,West Bengal,Political,1947–1971,খাদ্য\s*আন্দোলন
+124,EV124,Barak Valley language movement (Silchar),1961,1961,Assam,Political,1947–1971,শিলচর|বরাক
+125,EV125,Naxalbari uprising,1967,1972,West Bengal,Political,1947–1971,নকশাল
+126,EV126,Left Front government in West Bengal,1977,2011,West Bengal,Political,1972–2026,বামফ্রন্ট|বাম\s*ফ্রন্ট|জ্যোতি\s*বসু
+127,EV127,Marichjhapi,1979,1979,Sundarbans,Political,1972–2026,মরিচঝাঁপি
+128,EV128,Singur and Nandigram movements,2006,2008,West Bengal,Political,1972–2026,সিঙ্গুর|নন্দীগ্রাম
+129,EV129,Satyajit Ray and Bengali cinema,1955,1992,Bengal,Cultural,1947–1971,সত্যজিৎ|পথের\s*পাঁচালী
+130,EV130,Amartya Sen’s Nobel Prize,1998,1998,Bengal,Economic,1972–2026,অমর্ত্য
+131,EV131,Constitution of Bangladesh,1972,1972,Bangladesh,Political,1972–2026,১৯৭২\s*সালের\s*সংবিধান|বাংলাদেশের\s*সংবিধান|সংবিধান\s*প্রণয়ন
+132,EV132,Famine of 1974,1974,1974,Bangladesh,Economic,1972–2026,১৯৭৪\s*সালের\s*দুর্ভিক্ষ|চুয়াত্তরের\s*দুর্ভিক্ষ
+133,EV133,Assassination of Sheikh Mujibur Rahman (15 August 1975),1975,1975,Dhaka,Political,1972–2026,১৫\s*আগস্ট|পনেরোই\s*আগস্ট|বঙ্গবন্ধু\s*হত্যা
+134,EV134,Jail killing and 7 November 1975,1975,1975,Dhaka,Political,1972–2026,জেলহত্যা|জেল\s*হত্যা|৭\s*নভেম্বর|সিপাহি-জনতা
+135,EV135,Ziaur Rahman era,1975,1981,Bangladesh,Political,1972–2026,জিয়াউর\s*রহমান|জিয়া(র)?\s*(সরকার|শাসন|আমল)
+136,EV136,Ershad era and the 1990 uprising,1982,1990,Bangladesh,Political,1972–2026,এরশাদ|নব্বইয়ের\s*গণঅভ্যুত্থান
+137,EV137,1991 election and 1991 cyclone,1991,1991,Bangladesh,Political,1972–2026,১৯৯১\s*সালের\s*(নির্বাচন|ঘূর্ণিঝড়)
+138,EV138,Ganges Water Treaty,1996,1996,Bangladesh/India,Economic,1972–2026,গঙ্গা\s*(পানি|জল)\s*(বণ্টন\s*)?চুক্তি|ফারাক্কা
+139,EV139,Chittagong Hill Tracts Peace Accord,1997,1997,Chittagong Hill Tracts,Political,1972–2026,শান্তি\s*চুক্তি|শান্তিচুক্তি
+140,EV140,International Mother Language Day (UNESCO),1999,1999,Bangladesh,Cultural,1972–2026,আন্তর্জাতিক\s*মাতৃভাষা\s*দিবস
+141,EV141,Grameen Bank and Muhammad Yunus Nobel,2006,2006,Bangladesh,Economic,1972–2026,গ্রামীণ\s*ব্যাংক|ইউনূস
+142,EV142,BDR mutiny,2009,2009,Dhaka,Political,1972–2026,বিডিআর\s*বিদ্রোহ|পিলখানা
+143,EV143,International Crimes Tribunal,2010,2016,Bangladesh,Political,1972–2026,আন্তর্জাতিক\s*অপরাধ\s*ট্রাইব্যুনাল|যুদ্ধাপরাধ
+144,EV144,Shahbag movement,2013,2013,Dhaka,Political,1972–2026,শাহবাগ
+145,EV145,Rana Plaza collapse,2013,2013,Savar,Economic,1972–2026,রানা\s*প্লাজা
+146,EV146,Holey Artisan attack,2016,2016,Dhaka,Political,1972–2026,হলি\s*আর্টিজান
+147,EV147,Rohingya influx,2017,2017,Cox’s Bazar,Social,1972–2026,রোহিঙ্গা
+148,EV148,2018 quota reform and road-safety protests,2018,2018,Bangladesh,Political,1972–2026,কোটা\s*সংস্কার|নিরাপদ\s*সড়ক
+149,EV149,Padma Bridge opened,2022,2022,Bangladesh,Economic,1972–2026,পদ্মা\s*সেতু
+150,EV150,July 2024 uprising and fall of the Hasina government (5 August 2024),2024,2024,Bangladesh,Political,1972–2026,জুলাই\s*(গণ)?অভ্যুত্থান|জুলাই\s*বিপ্লব|৫\s*আগস্ট\s*২০২৪|২০২৪\s*সালের\s*(ছাত্র|গণ)
+151,EV151,Interim government of Muhammad Yunus,2024,2026,Bangladesh,Political,1972–2026,অন্তর্বর্তী(কালীন)?\s*সরকার
+152,EV152,February 2026 general election and July Charter referendum,2026,2026,Bangladesh,Political,1972–2026,জুলাই\s*সনদ|২০২৬\s*সালের\s*(জাতীয়\s*)?নির্বাচন|ত্রয়োদশ\s*জাতীয়\s*সংসদ
+153,EV153,Mahasthan Brahmi inscription,-300,-201,Bogra,Economic,Ancient (<600),মহাস্থান\s*ব্রাহ্মী|মহাস্থানলিপি|মহাস্থান\s*শিলালিপি
+154,EV154,Punch-marked silver coinage,-400,-100,Bengal,Economic,Ancient (<600),ছাপাঙ্কিত
+155,EV155,Periplus and Gangetic maritime trade,1,100,Bengal,Economic,Ancient (<600),পেরিপ্লাস|গাঙ্গে\s*বন্দর|গঙ্গে\s*বন্দর
+156,EV156,Ptolemy's account of Gangaridai,150,150,Bengal,Cultural,Ancient (<600),টলেমি
+157,EV157,Kushan coin circulation in Bengal,1,300,Bengal,Economic,Ancient (<600),কুষাণ
+158,EV158,Samudragupta's eastern conquests and Samatata frontier,335,375,Bengal,Political,Ancient (<600),সমুদ্রগুপ্ত|এলাহাবাদ\s*স্তম্ভ|প্রয়াগ\s*প্রশস্তি
+159,EV159,Faxian at Tamralipta,405,411,Tamralipta,Religious,Ancient (<600),ফা-হিয়েন|ফাহিয়েন|ফা\s*হিয়েন
+160,EV160,Gupta land-grant copperplates of North Bengal (Damodarpur),443,543,Varendra,Economic,Ancient (<600),দামোদরপুর|ধনাইদহ|বৈগ্রাম
+161,EV161,Vainyagupta's Gunaighar grant,507,507,Comilla,Political,Ancient (<600),বৈন্যগুপ্ত|গুণাইঘর|গুনাইঘর|গুনাইগড়
+162,EV162,"Independent Vanga kings (Gopachandra, Dharmaditya, Samacharadeva)",525,575,Vanga,Political,Ancient (<600),গোপচন্দ্র|ধর্মাদিত্য|সমাচারদেব
+163,EV163,Tamralipta port,-300,700,Midnapore,Economic,Ancient (<600),তাম্রলিপ্ত
+164,EV164,Jainism in Pundravardhana,-400,600,North Bengal,Religious,Ancient (<600),জৈন\s*ধর্ম|জৈনধর্ম|জৈন\s*মত|নির্গ্রন্থ
+165,EV165,"Shashanka, Harshavardhana and the death of Rajyavardhana",605,606,Gauda,Political,Early medieval (600–1199),রাজ্যবর্ধন|হর্ষবর্ধন
+166,EV166,Bhaskaravarman of Kamarupa and the Nidhanpur grant,600,650,Kamarupa/Sylhet,Political,Early medieval (600–1199),ভাস্করবর্ম|নিধনপুর
+167,EV167,Khadga dynasty of Samatata,625,725,Samatata,Political,Early medieval (600–1199),খড়্গ
+168,EV168,Deva dynasty of Samatata (Mainamati),720,800,Comilla,Political,Early medieval (600–1199),দেব\s*বংশ|দেববংশ|দেব\s*রাজবংশ
+169,EV169,"Tripartite struggle (Pala, Pratihara, Rashtrakuta)",780,850,North India,Political,Early medieval (600–1199),ত্রিশক্তি|প্রতিহার|রাষ্ট্রকূট
+170,EV170,Devapala's expansion,810,850,Bengal,Political,Early medieval (600–1199),দেবপাল
+171,EV171,Revival of Pala power under Mahipala I,988,1038,Bengal,Political,Early medieval (600–1199),মহীপাল
+172,EV172,Ramapala's recovery of Varendra,1077,1130,Varendra,Political,Early medieval (600–1199),রামপাল
+173,EV173,Buddhist establishments of Mainamati and Shalban Vihara,700,1100,Comilla,Religious,Early medieval (600–1199),শালবন|ময়নামতী|লালমাই
+174,EV174,Siddhacharyas and tantric Buddhism,800,1200,Bengal,Religious,Early medieval (600–1199),সিদ্ধাচার্য|বজ্রযান|তন্ত্রযান|সহজযান
+175,EV175,Jimutavahana's Dayabhaga,1100,1150,Bengal,Social,Early medieval (600–1199),দায়ভাগ|জীমূতবাহন
+176,EV176,Kulinism under the Senas,1160,1206,Bengal,Social,Early medieval (600–1199),কৌলীন্য|কুলীন
+177,EV177,"Sena court literature (Dhoyi, Umapatidhara, Halayudha)",1100,1206,Bengal,Cultural,Early medieval (600–1199),ধোয়ী|উমাপতিধর|হলায়ুধ|পবনদূত
+178,EV178,Ballalasena's Danasagara and Adbhutasagara,1160,1179,Bengal,Religious,Early medieval (600–1199),দানসাগর|অদ্ভুতসাগর
+179,EV179,Iwaz Khalji and Lakhnauti,1212,1227,Lakhnauti,Political,Medieval / Sultanate (1200–1499),ইওজ|লখনৌতি
+180,EV180,Tughral Khan's revolt and Balban's campaign,1271,1282,Bengal,Political,Medieval / Sultanate (1200–1499),তুগরল|বলবন
+181,EV181,Ibn Battuta in Bengal,1346,1346,Bengal,Cultural,Medieval / Sultanate (1200–1499),ইবনে\s*বতুতা|ইবন\s*বতুতা
+182,EV182,Sikandar Shah,1358,1390,Bengal,Political,Medieval / Sultanate (1200–1499),সিকান্দার\s*শাহ|সিকান্দর\s*শাহ
+183,EV183,Firuz Shah Tughluq's invasions (Ekdala),1353,1359,Bengal,Political,Medieval / Sultanate (1200–1499),একডালা|ফিরোজ\s*শাহ\s*তুঘলক|ফিরুজ\s*শাহ\s*তুঘলক
+184,EV184,Nur Qutb Alam and the Sufis of Pandua,1400,1415,Pandua,Religious,Medieval / Sultanate (1200–1499),নূর\s*কুতুব
+185,EV185,Fakhruddin Mubarak Shah at Sonargaon,1338,1349,Sonargaon,Political,Medieval / Sultanate (1200–1499),ফখরুদ্দীন|ফখরুদ্দিন
+186,EV186,Barbak Shah and the Habshi guards,1459,1474,Gauda,Political,Medieval / Sultanate (1200–1499),বারবক
+187,EV187,Habshi rule,1487,1494,Gauda,Political,Medieval / Sultanate (1200–1499),হাবশী
+188,EV188,Maladhar Basu's Srikrishnavijaya,1473,1480,Bengal,Cultural,Medieval / Sultanate (1200–1499),শ্রীকৃষ্ণবিজয়|মালাধর
+189,EV189,Shrikrishnakirtan of Baru Chandidas,1300,1499,Bengal,Cultural,Medieval / Sultanate (1200–1499),শ্রীকৃষ্ণকীর্তন|বড়ু\s*চণ্ডীদাস
+190,EV190,Shah Muhammad Sagir's Yusuf-Zulekha,1389,1410,Bengal,Cultural,Medieval / Sultanate (1200–1499),ইউসুফ.?জোলেখা|শাহ\s*মুহম্মদ\s*সগীর
+191,EV191,Ming embassies and Ma Huan's account,1405,1433,Bengal,Economic,Medieval / Sultanate (1200–1499),মা\s*হুয়ান|চেং\s*হো|ঝেং\s*হে
+192,EV192,Manasamangal of Vijay Gupta and Bipradas,1494,1495,Bengal,Religious,Medieval / Sultanate (1200–1499),মনসামঙ্গল|বিজয়\s*গুপ্ত|বিপ্রদাস
+193,EV193,Saptagram (Satgaon) port,1300,1600,Hooghly,Economic,Medieval / Sultanate (1200–1499),সপ্তগ্রাম|সাতগাঁ
+194,EV194,Nasrat Shah's patronage of Bengali translation,1519,1533,Gauda,Cultural,Early modern / Mughal (1500–1699),নসরত\s*শাহ|নুসরত\s*শাহ|পরাগল\s*খান|কবীন্দ্র\s*পরমেশ্বর
+195,EV195,Rupa and Sanatana Goswami and the Vrindavan Goswamis,1500,1560,Vrindavan/Bengal,Religious,Early modern / Mughal (1500–1699),রূপ\s*গোস্বামী|সনাতন\s*গোস্বামী|ষড়\s*গোস্বামী
+196,EV196,Karrani dynasty,1564,1576,Bengal,Political,Early modern / Mughal (1500–1699),কররানী|কররানি|সুলায়মান|সুলাইমান
+197,EV197,Todar Mal's revenue settlement,1582,1582,Bengal,Economic,Early modern / Mughal (1500–1699),টোডরমল|তোডরমল|আসল\s*জমা\s*তুমার
+198,EV198,Ralph Fitch in Bengal,1586,1586,Bengal,Economic,Early modern / Mughal (1500–1699),রালফ\s*ফিচ|র‍্যালফ\s*ফিচ|রাল্ফ\s*ফিচ
+199,EV199,Man Singh's governorship,1594,1606,Bengal,Political,Early modern / Mughal (1500–1699),মানসিংহ|মান\s*সিংহ
+200,EV200,Krishnadas Kaviraj's Chaitanya Charitamrita,1560,1615,Bengal,Religious,Early modern / Mughal (1500–1699),চৈতন্যচরিতামৃত|কৃষ্ণদাস\s*কবিরাজ
+201,EV201,Kashiram Das's Mahabharata,1600,1650,Bengal,Cultural,Early modern / Mughal (1500–1699),কাশীরাম
+202,EV202,Shah Shuja's governorship,1639,1660,Bengal,Political,Early modern / Mughal (1500–1699),শাহ\s*সুজা|শাহসুজা
+203,EV203,Mir Jumla's governorship and Assam campaign,1660,1663,Bengal/Assam,Political,Early modern / Mughal (1500–1699),মীর\s*জুমলা
+204,EV204,Dutch at Chinsura,1653,1825,Hooghly,Economic,Early modern / Mughal (1500–1699),ওলন্দাজ|চুঁচুড়া|চিনসুরা
+205,EV205,French at Chandernagore,1673,1950,Hooghly,Economic,Early modern / Mughal (1500–1699),ফরাসি|ফরাসী|চন্দননগর
+206,EV206,François Bernier in Bengal,1660,1666,Bengal,Cultural,Early modern / Mughal (1500–1699),বার্নিয়ার
+207,EV207,Muslin trade of Dhaka,1600,1800,Dhaka,Economic,Early modern / Mughal (1500–1699),মসলিন
+208,EV208,Lalbagh Fort,1678,1688,Dhaka,Cultural,Early modern / Mughal (1500–1699),লালবাগ
+209,EV209,Shaista Khan's governorship,1664,1688,Bengal,Political,Early modern / Mughal (1500–1699),শায়েস্তা
+210,EV210,Azim-us-Shan and the Calcutta zamindari,1697,1712,Bengal,Political,Early modern / Mughal (1500–1699),আজিম-উস-শান|আজিমুশ্শান|আজিম\s*উস\s*শান
+211,EV211,Introduction of tobacco,1500,1699,Bengal,Economic,Early modern / Mughal (1500–1699),তামাক
+212,EV212,Farrukhsiyar's farman to the Company,1717,1717,Bengal,Economic,18th c.,ফররুখশিয়ার|ফারুখশিয়ার|ফররুখসিয়ার
+213,EV213,House of Jagat Seth,1717,1764,Murshidabad,Economic,18th c.,জগৎ\s*শেঠ|জগত\s*শেঠ
+214,EV214,Bharatchandra's Annadamangal,1752,1752,Nadia,Cultural,18th c.,ভারতচন্দ্র|অন্নদামঙ্গল
+215,EV215,Ramprasad Sen and Shakta padavali,1718,1775,Bengal,Religious,18th c.,রামপ্রসাদ|শাক্ত\s*পদাবলী
+216,EV216,Krishnachandra of Nadia,1728,1782,Nadia,Cultural,18th c.,কৃষ্ণচন্দ্র
+217,EV217,Siraj-ud-Daulah takes Calcutta (Black Hole),1756,1756,Calcutta,Political,18th c.,অন্ধকূপ|কলকাতা\s*দখল|কলিকাতা\s*দখল
+218,EV218,Dual government,1765,1772,Bengal,Political,18th c.,দ্বৈতশাসন|দ্বৈত\s*শাসন
+219,EV219,Muhammad Reza Khan as naib diwan,1765,1772,Murshidabad,Political,18th c.,রেজা\s*খান|রেজা\s*খাঁ
+220,EV220,Quinquennial settlement,1772,1777,Bengal,Economic,18th c.,পাঁচসালা
+221,EV221,Supreme Court at Calcutta,1774,1774,Calcutta,Political,18th c.,সুপ্রিম\s*কোর্ট|সুপ্রীম\s*কোর্ট
+222,EV222,Trial and execution of Nandakumar,1775,1775,Calcutta,Political,18th c.,নন্দকুমার
+223,EV223,Rani Bhabani of Natore,1748,1802,Natore,Political,18th c.,রাণী\s*ভবানী|রানী\s*ভবানী
+224,EV224,Calcutta Madrasa,1780,1780,Calcutta,Cultural,18th c.,কলিকাতা\s*মাদ্রাসা|কলকাতা\s*মাদ্রাসা|আলিয়া\s*মাদ্রাসা
+225,EV225,"Bengali printing types (Wilkins, Panchanan Karmakar)",1778,1778,Hooghly,Cultural,18th c.,পঞ্চানন|উইলকিন্স
+226,EV226,Decennial settlement,1790,1793,Bengal,Economic,18th c.,দশসালা
+227,EV227,Cornwallis Code,1793,1793,Bengal,Political,18th c.,কর্নওয়ালিস
+228,EV228,"First Bengali newspapers (Samachar Darpan, Digdarshan)",1818,1818,Serampore,Cultural,19th c.,সমাচার\s*দর্পণ|দিগদর্শন|বাঙ্গাল\s*গেজেট
+229,EV229,Sambad Kaumudi,1821,1821,Calcutta,Cultural,19th c.,সম্বাদ\s*কৌমুদী|সংবাদ\s*কৌমুদী
+230,EV230,Sanskrit College founded,1824,1824,Calcutta,Cultural,19th c.,সংস্কৃত\s*কলেজ
+231,EV231,Dharma Sabha,1830,1830,Calcutta,Religious,19th c.,ধর্মসভা
+232,EV232,Tattvabodhini Sabha and Patrika,1839,1843,Calcutta,Religious,19th c.,তত্ত্ববোধিনী
+233,EV233,Dhaka College founded,1841,1841,Dhaka,Cultural,19th c.,ঢাকা\s*কলেজ
+234,EV234,Abolition of slavery in British India,1843,1843,India,Social,19th c.,দাসপ্রথা|দাসত্ব\s*প্রথা|দাস\s*প্রথা
+235,EV235,Bethune School and women's education,1849,1849,Calcutta,Social,19th c.,বেথুন|স্ত্রীশিক্ষা|নারীশিক্ষা
+236,EV236,British Indian Association,1851,1851,Calcutta,Political,19th c.,ব্রিটিশ\s*ইন্ডিয়ান\s*অ্যাসোসিয়েশন
+237,EV237,Wood's Despatch,1854,1854,India,Cultural,19th c.,উডের\s*ডেসপ্যাচ|উড\s*ডেসপ্যাচ|উডস\s*ডেসপ্যাচ
+238,EV238,Campaign against Kulin polygamy,1855,1873,Bengal,Social,19th c.,বহুবিবাহ
+239,EV239,Mohammedan Literary Society (Abdul Latif),1863,1863,Calcutta,Social,19th c.,মোহামেডান\s*লিটারারি|আবদুল\s*লতিফ
+240,EV240,Brahmo Samaj of India (Keshab Chandra Sen),1866,1866,Calcutta,Religious,19th c.,কেশবচন্দ্র|ভারতবর্ষীয়\s*ব্রাহ্মসমাজ
+241,EV241,Hindu Mela,1867,1867,Calcutta,Cultural,19th c.,হিন্দুমেলা|হিন্দু\s*মেলা
+242,EV242,Public theatre in Calcutta (National Theatre),1872,1872,Calcutta,Cultural,19th c.,ন্যাশনাল\s*থিয়েটার|সাধারণ\s*রঙ্গালয়|জাতীয়\s*নাট্যশালা
+243,EV243,First census of Bengal,1872,1872,Bengal,Social,19th c.,আদমশুমারি
+244,EV244,Indian Association (Surendranath Banerjee),1876,1876,Calcutta,Political,19th c.,ইন্ডিয়ান\s*অ্যাসোসিয়েশন|ভারত\s*সভা|সুরেন্দ্রনাথ
+245,EV245,Central National Mohammedan Association (Ameer Ali),1877,1877,Calcutta,Political,19th c.,ন্যাশনাল\s*মোহামেডান|আমীর\s*আলী
+246,EV246,Sadharan Brahmo Samaj,1878,1878,Calcutta,Religious,19th c.,সাধারণ\s*ব্রাহ্ম
+247,EV247,Ramakrishna Paramahamsa,1836,1886,Dakshineswar,Religious,19th c.,রামকৃষ্ণ
+248,EV248,Mir Mosharraf Hossain's Bishad Sindhu,1885,1891,Kushtia,Cultural,19th c.,বিষাদ.?সিন্ধু|মীর\s*মশাররফ
+249,EV249,Age of Consent Act,1891,1891,India,Social,19th c.,সম্মতি\s*আইন|সহবাস\s*সম্মতি
+250,EV250,Ramakrishna Mission,1897,1897,Calcutta,Religious,19th c.,রামকৃষ্ণ\s*মিশন
+251,EV251,Anushilan Samiti and Jugantar,1902,1930,Bengal,Political,20th c. to 1947,অনুশীলন\s*সমিতি|যুগান্তর\s*দল
+252,EV252,Haraprasad Shastri's discovery of the Charyapada,1907,1916,Nepal/Bengal,Cultural,20th c. to 1947,হরপ্রসাদ
+253,EV253,Morley–Minto reforms and separate electorates,1909,1909,India,Political,20th c. to 1947,মর্লি.?মিন্টো|পৃথক\s*নির্বাচন
+254,EV254,Begum Rokeya and the Sakhawat Memorial School,1911,1932,Calcutta,Social,20th c. to 1947,রোকেয়া|সাখাওয়াত
+255,EV255,Sabuj Patra,1914,1927,Calcutta,Cultural,20th c. to 1947,সবুজ\s*?পত্র
+256,EV256,Saogat,1918,1950,Calcutta,Cultural,20th c. to 1947,সওগাত
+257,EV257,Khilafat and Non-cooperation movements,1919,1924,India,Political,20th c. to 1947,খিলাফত|অসহযোগ
+258,EV258,Maimansingha Gitika published,1923,1932,Mymensingh,Cultural,20th c. to 1947,মৈমনসিংহ\s*গীতিকা|ময়মনসিংহ\s*গীতিকা
+259,EV259,Muslim Sahitya Samaj and the Freedom of Intellect movement,1926,1938,Dhaka,Cultural,20th c. to 1947,মুসলিম\s*সাহিত্য\s*সমাজ|বুদ্ধির\s*মুক্তি|শিখা\s*গোষ্ঠী
+260,EV260,Child Marriage Restraint (Sarda) Act,1929,1929,India,Social,20th c. to 1947,সারদা\s*আইন|বাল্যবিবাহ\s*নিরোধ
+261,EV261,Civil disobedience movement,1930,1934,India,Political,20th c. to 1947,আইন\s*অমান্য
+262,EV262,Communal Award,1932,1932,India,Political,20th c. to 1947,সাম্প্রদায়িক\s*রোয়েদাদ
+263,EV263,Government of India Act 1935,1935,1937,India,Political,20th c. to 1947,ভারত\s*শাসন\s*আইন|১৯৩৫\s*সালের\s*ভারত
+264,EV264,Debt settlement boards (Bengal Agricultural Debtors Act),1935,1943,Bengal,Economic,20th c. to 1947,ঋণ\s*সালিশি|সালিশি\s*বোর্ড|কৃষি\s*খাতক|খাতক\s*আইন
+265,EV265,Tanka movement of the Hajong,1937,1950,Mymensingh,Economic,20th c. to 1947,টঙ্ক
+266,EV266,Awami Muslim League founded,1949,1949,Dhaka,Political,1947–1971,আওয়ামী\s*মুসলিম\s*লীগ
+267,EV267,Abolition of zamindari (State Acquisition and Tenancy Act),1950,1951,East Bengal,Economic,1947–1971,জমিদারি\s*প্রথা\s*(বিলোপ|উচ্ছেদ)|জমিদারী\s*প্রথা\s*(বিলোপ|উচ্ছেদ)|রাষ্ট্রীয়\s*অধিগ্রহণ|অধিগ্রহণ\s*ও\s*প্রজাস্বত্ব
+268,EV268,Constitution of Pakistan 1956,1956,1956,Pakistan,Political,1947–1971,১৯৫৬\s*সালের\s*সংবিধান
+269,EV269,Kagmari conference,1957,1957,Tangail,Political,1947–1971,কাগমারী
+270,EV270,Muslim Family Laws Ordinance,1961,1961,Pakistan,Social,1947–1971,মুসলিম\s*পারিবারিক\s*আইন
+271,EV271,Tagore centenary and Chhayanaut,1961,1961,Dhaka,Cultural,1947–1971,ছায়ানট|রবীন্দ্র\s*জন্মশতবার্ষিকী
+272,EV272,Education movement of 1962,1962,1962,East Pakistan,Political,1947–1971,শরীফ\s*কমিশন|বাষট্টির\s*শিক্ষা|১৯৬২\s*সালের\s*শিক্ষা
+273,EV273,Ban on Rabindra Sangeet in Pakistani media,1967,1967,East Pakistan,Cultural,1947–1971,রবীন্দ্রসংগীত|রবীন্দ্র\s*সঙ্গীত|রবীন্দ্রসঙ্গীত
+274,EV274,Bangladesh Mahila Parishad,1970,2026,Bangladesh,Social,1947–1971,মহিলা\s*পরিষদ
+275,EV275,Nationalisation of industries and banks,1972,1975,Bangladesh,Economic,1972–2026,জাতীয়করণ|রাষ্ট্রায়ত্ত
+276,EV276,BRAC founded,1972,1972,Bangladesh,Economic,1972–2026,ব্র্যাক
+277,EV277,Fourth Amendment and BAKSAL,1975,1975,Bangladesh,Political,1972–2026,বাকশাল|চতুর্থ\s*সংশোধনী|একদলীয়
+278,EV278,Rise of the garment industry,1978,2026,Bangladesh,Economic,1972–2026,তৈরি\s*পোশাক|পোশাক\s*শিল্প|গার্মেন্টস
+279,EV279,Dowry Prohibition Act,1980,1980,Bangladesh,Social,1972–2026,যৌতুক\s*নিরোধ|যৌতুক\s*নিষিদ্ধ
+280,EV280,Expansion of microcredit,1983,2026,Bangladesh,Economic,1972–2026,ক্ষুদ্রঋণ
+281,EV281,Islam as state religion (Eighth Amendment),1988,1988,Bangladesh,Religious,1972–2026,রাষ্ট্রধর্ম|অষ্টম\s*সংশোধনী
+282,EV282,Caretaker government system,1996,2011,Bangladesh,Political,1972–2026,তত্ত্বাবধায়ক
+283,EV283,Military-backed caretaker government (1/11),2007,2008,Bangladesh,Political,1972–2026,এক-এগারো|১/১১|ওয়ান-ইলেভেন|২০০৭\s*সালের
+284,EV284,Hefazat-e-Islam movement,2013,2013,Dhaka,Religious,1972–2026,হেফাজত
+285,EV285,Trinamool government in West Bengal,2011,2026,West Bengal,Political,1972–2026,তৃণমূল

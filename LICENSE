@@ -1,0 +1,38 @@
+SHEKOR: Sentence-level Historical Evidence Corpus of Bengali Origins and Records
+and the ArcoBengalNAM notebook
+Compiled by Nafees Al Mahadi, International University of Business Agriculture and Technology (IUBAT), Dhaka, 2026
+
+1. Annotations and compilation (data/)
+
+The following are licensed under the Creative Commons Attribution-ShareAlike
+4.0 International License (CC BY-SA 4.0):
+
+  - all columns of data/SHEKOR_full.csv and data/SHEKOR_training.csv except `text`
+    (mode labels, dates, eras, entity spans and types, KG node IDs, splits,
+    provenance, and the selection and arrangement of the rows);
+  - data/SHEKOR_nodes.csv, data/SHEKOR_edges.csv and
+    data/SHEKOR_relation_candidates.csv (except `text`);
+  - the tags (but not the tokens) in data/SHEKOR_ner_bio.jsonl;
+  - data/SHEKOR_events.csv, data/SHEKOR_event_coverage.csv and the removal lists;
+  - DATASHEET.md, README.md and this file.
+
+Full licence text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+2. Sentence text
+
+This release does not relicense the source sentences (the `text` columns and
+the tokens in data/SHEKOR_ner_bio.jsonl). Each row names its source in the
+`source`, `author`, `source_url` and `license` columns, and the sources are
+listed in DATASHEET.md, section 2. Please cite the original source when you
+reuse a sentence. Rows from Bengali Wikipedia are CC BY-SA 4.0, and reuse must
+credit "Bengali Wikipedia contributors".
+
+3. Notebook (notebooks/)
+
+notebooks/ArcoBengalNAM.ipynb is released under the same CC BY-SA 4.0 licence.
+
+4. Disclaimer
+
+The dataset is provided "as is", without warranty of any kind. Mode labels are
+source-corpus labels or were first proposed by a language model, and every
+label was checked by the compiler. Entity annotation is rule-based.

@@ -1,0 +1,286 @@
+﻿Id,event_id,event,start,end,period,mode,n_in_window,n_outside_window,status,example_Ids
+1,EV001,Wari-Bateshwar early urban settlement,-450,-100,Ancient (<600),Cultural,25,22,OK,75|103|106|108|110
+2,EV002,Chandraketugarh early historic site,-300,300,Ancient (<600),Cultural,14,18,THIN,264|363|451|452|453
+3,EV003,Mahasthangarh / Pundranagara,-300,1200,Ancient (<600),Political,38,15,OK,233|264|322|323|324
+4,EV004,Pandu Rajar Dhibi chalcolithic site,-2000,-700,Ancient (<600),Cultural,1,1,THIN,8
+5,EV005,Gangaridai and Alexander’s campaign,-326,-326,Ancient (<600),Political,26,31,OK,210|228|231|232|245
+6,EV006,Mauryan rule over Bengal,-322,-185,Ancient (<600),Political,36,8,OK,212|242|248|310|318
+7,EV007,Gupta rule over Bengal,320,550,Ancient (<600),Political,53,7,OK,630|637|638|640|642
+8,EV008,"Kingdoms of Vanga, Samatata and Harikela",300,900,Ancient (<600),Political,71,61,OK,632|633|636|727|745
+9,EV009,Shashanka of Gauda,590,625,Ancient (<600),Political,94,12,OK,651|732|733|735|738
+10,EV010,Xuanzang’s visit to Bengal,638,640,Early medieval (600–1199),Cultural,31,5,OK,800|823|827|829|832
+11,EV011,Matsyanyaya (period of anarchy),650,750,Early medieval (600–1199),Political,3,1,THIN,950|1050|1254
+12,EV012,Election of Gopala and founding of the Pala dynasty,750,750,Early medieval (600–1199),Political,1,6,THIN,1284
+13,EV013,Pala dynasty,750,1161,Early medieval (600–1199),Political,221,4,OK,1092|1093|1096|1105|1106
+14,EV014,Dharmapala and Somapura (Paharpur) Mahavihara,780,810,Early medieval (600–1199),Religious,25,23,OK,1055|1091|1110|1129|1179
+15,EV015,Vikramashila Mahavihara,800,1200,Early medieval (600–1199),Cultural,15,1,OK,1108|1131|1179|1228|1243
+16,EV016,Jagaddala Mahavihara,1090,1200,Early medieval (600–1199),Religious,11,1,THIN,1543|1546|1623|1713|1961
+17,EV017,Atisha Dipankara goes to Tibet,1040,1042,Early medieval (600–1199),Religious,10,5,THIN,1577|1578|1636|1698|1700
+18,EV018,Chola raid on Bengal (Rajendra Chola),1021,1025,Early medieval (600–1199),Political,6,1,THIN,1670|1801|1916|2019|2131
+19,EV019,"Kaibarta revolt (Divya, Bhima)",1070,1080,Early medieval (600–1199),Political,10,5,THIN,1653|1980|2003|2005|2029
+20,EV020,Ramacharita of Sandhyakar Nandi,1120,1130,Early medieval (600–1199),Cultural,6,8,THIN,1999|2021|2188|2490|2493
+21,EV021,Chandra and Varman dynasties of East Bengal,900,1150,Early medieval (600–1199),Political,16,4,OK,1547|1663|1770|1776|1782
+22,EV022,Sena dynasty,1097,1225,Early medieval (600–1199),Political,202,12,OK,1523|1524|1534|1540|1541
+23,EV023,Jayadeva’s Gita Govinda,1150,1200,Early medieval (600–1199),Cultural,32,6,OK,1962|2141|2149|2151|2152
+24,EV024,Charyapada (Old Bengali),900,1200,Early medieval (600–1199),Cultural,76,10,OK,1302|1711|1741|1854|1855
+25,EV025,Bakhtiyar Khalji’s conquest of Nadia/Gauda,1204,1205,Medieval / Sultanate (1200–1499),Political,67,4,OK,2442|2538|2552|2623|2625
+26,EV026,Shah Jalal in Sylhet,1303,1303,Medieval / Sultanate (1200–1499),Religious,44,21,OK,2905|2906|2908|2953|3026
+27,EV027,Independent Bengal Sultanate (Ilyas Shahi),1338,1538,Medieval / Sultanate (1200–1499),Political,129,1,OK,2848|2988|3147|3237|3242
+28,EV028,Adina Mosque,1374,1375,Medieval / Sultanate (1200–1499),Cultural,6,0,THIN,3437|3651|3657|4112|4231
+29,EV029,Ghiyasuddin Azam Shah and Ming China contacts,1390,1411,Medieval / Sultanate (1200–1499),Political,25,2,OK,3227|3275|3439|3603|3605
+30,EV030,Raja Ganesha and Jalaluddin,1414,1433,Medieval / Sultanate (1200–1499),Political,30,8,OK,3242|3611|3674|3912|3920
+31,EV031,Khan Jahan Ali and Bagerhat (Sixty Dome Mosque),1440,1459,Medieval / Sultanate (1200–1499),Religious,29,2,OK,3252|3260|3265|3266|3458
+32,EV032,Krittivasi Ramayana,1400,1500,Medieval / Sultanate (1200–1499),Cultural,13,2,THIN,3273|3664|3668|3671|3673
+33,EV033,Husain Shahi dynasty (Alauddin Husain Shah),1494,1538,Medieval / Sultanate (1200–1499),Political,124,3,OK,3472|3675|3696|3859|3937
+34,EV034,Chaitanya and Gaudiya Vaishnavism,1486,1534,Medieval / Sultanate (1200–1499),Religious,135,17,OK,3672|3832|3833|3876|3880
+35,EV035,Portuguese at Chittagong and Hooghly,1517,1632,Early modern / Mughal (1500–1699),Economic,73,9,OK,3960|4169|4239|4255|4556
+36,EV036,Sher Shah Suri,1538,1545,Early modern / Mughal (1500–1699),Political,28,0,OK,4370|4392|4401|4425|4457
+37,EV037,Mughal conquest of Bengal (Battle of Tukaroi/Rajmahal),1575,1576,Early modern / Mughal (1500–1699),Political,78,15,OK,4360|4369|4374|4376|4383
+38,EV038,"Baro-Bhuiyans (Isa Khan, Musa Khan)",1576,1611,Early modern / Mughal (1500–1699),Political,29,1,OK,4403|4428|4732|5083|5134
+39,EV039,Pratapaditya and Kedar Ray,1590,1612,Early modern / Mughal (1500–1699),Political,45,4,OK,4014|4080|4397|4403|4428
+40,EV040,Islam Khan makes Dhaka (Jahangirnagar) the capital,1608,1610,Early modern / Mughal (1500–1699),Political,32,7,OK,4494|5309|5593|5594|5595
+41,EV041,Mukundaram’s Chandimangal,1590,1600,Early modern / Mughal (1500–1699),Cultural,18,10,OK,4014|4047|4366|4367|4368
+42,EV042,"Arakanese court poetry (Alaol, Daulat Qazi)",1620,1680,Early modern / Mughal (1500–1699),Cultural,5,6,THIN,4668|5601|5602|5860|6101
+43,EV043,Mog/Arakanese and Portuguese raids,1580,1666,Early modern / Mughal (1500–1699),Political,1,0,THIN,5328
+44,EV044,Shaista Khan captures Chittagong from Arakan,1666,1666,Early modern / Mughal (1500–1699),Political,22,5,OK,4494|5005|5249|5708|5710
+45,EV045,English factory at Hooghly,1651,1651,Early modern / Mughal (1500–1699),Economic,1,0,THIN,8201
+46,EV046,Founding of Calcutta by Job Charnock,1690,1690,Early modern / Mughal (1500–1699),Political,5,0,THIN,5550|5551|6424|6429|9021
+47,EV047,Murshid Quli Khan and Murshidabad as capital,1700,1727,18th c.,Political,42,0,OK,6418|6440|6457|6461|6611
+48,EV048,Alivardi Khan,1740,1756,18th c.,Political,83,0,OK,6455|6459|6460|6461|6463
+49,EV049,Bargi (Maratha) raids,1741,1751,18th c.,Political,10,4,THIN,6466|6468|6471|6603|6604
+50,EV050,Battle of Plassey,1757,1757,18th c.,Political,79,2,OK,5845|6451|6477|6569|6573
+51,EV051,Mir Qasim and Battle of Buxar,1763,1764,18th c.,Political,39,1,OK,5671|6547|6757|7830|7836
+52,EV052,Grant of the Diwani to the Company,1765,1765,18th c.,Economic,111,14,OK,6399|6652|6692|6726|6744
+53,EV053,Great Bengal Famine (Chhiattorer Monnontor),1770,1770,18th c.,Economic,23,1,OK,6454|6479|6485|6579|6761
+54,EV054,Sannyasi-Fakir rebellion,1763,1800,18th c.,Political,11,0,THIN,6439|6453|9932|9933|9940
+55,EV055,"Warren Hastings, Regulating Act",1772,1785,18th c.,Political,119,0,OK,6480|6481|6482|6513|6552
+56,EV056,Halhed’s Bengali grammar,1778,1778,18th c.,Cultural,1,0,THIN,10310
+57,EV057,Asiatic Society founded,1784,1784,18th c.,Cultural,15,3,OK,6743|8559|8563|10350|10351
+58,EV058,Permanent Settlement,1793,1793,18th c.,Economic,176,10,OK,6580|6598|6602|6610|6612
+59,EV059,Serampore Mission and press,1800,1837,19th c.,Cultural,40,1,OK,7144|7883|7884|7885|8485
+60,EV060,Fort William College,1800,1854,19th c.,Cultural,20,0,OK,7034|9016|10329|11777|11779
+61,EV061,Hindu College founded,1817,1817,19th c.,Cultural,43,0,OK,6719|7139|10488|10574|10600
+62,EV062,Raja Rammohan Roy and Brahmo Samaj,1815,1833,19th c.,Religious,232,0,OK,6546|7137|7138|7139|7140
+63,EV063,Abolition of Sati,1829,1829,19th c.,Social,30,0,OK,7880|8468|10568|10724|10747
+64,EV064,Young Bengal and Derozio,1826,1843,19th c.,Cultural,70,0,OK,7706|10567|10574|10576|10577
+65,EV065,Titumir’s rebellion (Basherkella),1831,1831,19th c.,Political,91,0,OK,10288|10338|10554|10555|13270
+66,EV066,"Faraizi movement (Haji Shariatullah, Dudu Miyan)",1818,1860,19th c.,Religious,127,1,OK,8276|8300|8301|8309|8313
+67,EV067,Macaulay’s Minute and English education,1835,1835,19th c.,Cultural,3,0,THIN,16621|16625|16626
+68,EV068,Santal Hul (rebellion),1855,1856,19th c.,Political,32,6,OK,6649|6864|6870|7250|7251
+69,EV069,Widow Remarriage Act,1856,1856,19th c.,Social,43,1,OK,10663|10753|10756|10757|10773
+70,EV070,Revolt of 1857 in Bengal,1857,1858,19th c.,Political,16,0,OK,10637|10762|10779|14064|15970
+71,EV071,University of Calcutta founded,1857,1857,19th c.,Cultural,40,2,OK,14360|16797|17041|17063|17121
+72,EV072,Indigo revolt and Nil Darpan,1859,1862,19th c.,Political,103,0,OK,6715|7708|7717|7720|7721
+73,EV073,Michael Madhusudan’s Meghnadbadh Kavya,1861,1861,19th c.,Cultural,81,1,OK,8678|10479|10480|10481|10483
+74,EV074,Bankim Chandra and Bangadarshan,1872,1882,19th c.,Cultural,157,0,OK,10464|10471|10491|10492|10495
+75,EV075,Pabna peasant uprising,1873,1873,19th c.,Political,6,0,THIN,12561|12619|13052|13058|17015
+76,EV076,Vernacular Press Act,1878,1878,19th c.,Political,1,0,THIN,17064
+77,EV077,Ilbert Bill controversy,1883,1884,19th c.,Political,4,0,THIN,15928|17107|17119|17150
+78,EV078,Bengal Tenancy Act,1885,1885,19th c.,Economic,41,0,OK,7525|12316|12600|12620|13076
+79,EV079,Indian National Congress founded,1885,1885,19th c.,Political,19,0,OK,10671|15690|17147|17148|17170
+80,EV080,Vivekananda at the Parliament of Religions,1893,1893,19th c.,Religious,47,0,OK,10493|10545|10551|10657|10658
+81,EV081,Lalon Fakir and the Baul tradition,1774,1890,18th c.,Religious,41,8,OK,5897|6269|8244|8534|8667
+82,EV082,Railways in Bengal,1854,1900,19th c.,Economic,45,0,OK,10843|11078|11079|11080|11081
+83,EV083,Tea plantations in Sylhet/Assam,1854,1947,19th c.,Economic,38,1,OK,11608|11614|11615|12393|12394
+84,EV084,Jute economy,1850,1990,19th c.,Economic,77,4,OK,7270|7818|7819|9467|9905
+85,EV085,Partition of Bengal,1905,1905,20th c. to 1947,Political,103,0,OK,13142|14476|14478|14479|14480
+86,EV086,Swadeshi movement,1905,1911,20th c. to 1947,Political,56,1,OK,11303|11665|12508|12826|14476
+87,EV087,All-India Muslim League founded at Dhaka,1906,1906,20th c. to 1947,Political,187,0,OK,14012|14013|14015|16232|17337
+88,EV088,Alipore bomb case,1908,1909,20th c. to 1947,Political,8,0,THIN,14409|16205|16206|16209|16211
+89,EV089,Annulment of the Partition,1911,1911,20th c. to 1947,Political,22,0,OK,13142|17281|17283|20816|20826
+90,EV090,Tagore’s Nobel Prize,1913,1913,20th c. to 1947,Cultural,7,0,THIN,16926|21010|21983|27501|27757
+91,EV091,Dhaka University founded,1921,1921,20th c. to 1947,Cultural,92,2,OK,10928|16219|16235|17747|17757
+92,EV092,Bengal Pact (C. R. Das),1923,1923,20th c. to 1947,Political,3,0,THIN,25394|25600|27263
+93,EV093,Kazi Nazrul Islam,1919,1942,20th c. to 1947,Cultural,69,2,OK,13454|13474|14461|14480|16228
+94,EV094,"Chittagong Armoury Raid (Surya Sen, Pritilata)",1930,1934,20th c. to 1947,Political,34,2,OK,16215|16216|16234|16237|16238
+95,EV095,Krishak Praja Party and 1937 election,1936,1937,20th c. to 1947,Political,22,0,OK,17709|18384|18960|19012|19059
+96,EV096,Lahore Resolution,1940,1940,20th c. to 1947,Political,22,0,OK,17477|17495|18210|18985|20393
+97,EV097,Quit India and the Tamluk national government,1942,1944,20th c. to 1947,Political,5,0,THIN,19291|19593|27483|27486|27490
+98,EV098,Subhas Chandra Bose and the INA,1941,1945,20th c. to 1947,Political,13,2,THIN,17313|17321|17322|19002|19564
+99,EV099,Bengal Famine of 1943 (Panchasher Monnontor),1943,1944,20th c. to 1947,Economic,4,0,THIN,27491|27496|27500|27517
+100,EV100,Tebhaga movement,1946,1947,20th c. to 1947,Economic,22,0,OK,18970|19101|19128|19129|19137
+101,EV101,Direct Action Day / Great Calcutta Killings,1946,1946,20th c. to 1947,Political,20,0,OK,10753|16334|17409|17499|17500
+102,EV102,Noakhali riots,1946,1946,20th c. to 1947,Political,50,5,OK,12272|13098|13228|13548|13560
+103,EV103,United Bengal plan (Suhrawardy–Sarat Bose),1947,1947,1947–1971,Political,17,0,OK,17503|17540|17542|19402|19404
+104,EV104,Sylhet referendum,1947,1947,1947–1971,Political,22,0,OK,26321|26323|26324|27672|27687
+105,EV105,Partition of 1947 and Radcliffe Line,1947,1947,1947–1971,Political,200,1,OK,12383|17331|17332|17333|17335
+106,EV106,Language Movement (21 February 1952),1948,1952,1947–1971,Political,117,2,OK,18191|18208|18209|19018|19392
+107,EV107,United Front election victory,1954,1954,1947–1971,Political,23,0,OK,22573|22580|23258|23261|23262
+108,EV108,Bangla Academy founded,1955,1955,1947–1971,Cultural,2,0,THIN,26076|28860
+109,EV109,Martial law of Ayub Khan,1958,1969,1947–1971,Political,79,0,OK,18995|19996|20310|21060|22145
+110,EV110,Kaptai Dam and Chakma displacement,1960,1964,1947–1971,Economic,6,0,THIN,20358|21750|22859|25946|27990
+111,EV111,Six-Point Programme,1966,1966,1947–1971,Political,45,0,OK,18275|18978|18980|18981|18983
+112,EV112,Agartala Conspiracy Case,1968,1969,1947–1971,Political,45,1,OK,18274|18995|19025|23083|26018
+113,EV113,1969 mass uprising,1969,1969,1947–1971,Political,8,0,THIN,23821|28072|28074|28092|28093
+114,EV114,Bhola cyclone and 1970 election,1970,1970,1947–1971,Political,4,0,THIN,28114|28131|28139|28159
+115,EV115,7 March speech,1971,1971,1947–1971,Political,20,0,OK,19035|23013|25849|25851|25852
+116,EV116,Operation Searchlight / 25–26 March,1971,1971,1947–1971,Political,45,0,OK,19038|20088|22976|22983|22995
+117,EV117,Mujibnagar Government,1971,1971,1947–1971,Political,15,0,OK,19039|23008|26704|26727|26734
+118,EV118,Liberation War of Bangladesh,1971,1971,1947–1971,Political,232,0,OK,13361|13362|13364|13936|14179
+119,EV119,Razakars and Al-Badr,1971,1971,1947–1971,Political,25,0,OK,26086|26089|26090|26092|26096
+120,EV120,Killing of intellectuals (14 December),1971,1971,1947–1971,Political,16,0,OK,23064|26091|26102|26613|26614
+121,EV121,Surrender of 16 December 1971,1971,1971,1947–1971,Political,34,12,OK,13911|16410|17539|23061|23065
+122,EV122,Refugee influx and colonies in West Bengal,1947,1971,1947–1971,Social,49,3,OK,17329|17344|17350|17353|17373
+123,EV123,Food movement in West Bengal,1959,1966,1947–1971,Political,0,0,MISSING,
+124,EV124,Barak Valley language movement (Silchar),1961,1961,1947–1971,Political,3,4,THIN,26387|26832|27973
+125,EV125,Naxalbari uprising,1967,1972,1947–1971,Political,3,0,THIN,21889|21890|28034
+126,EV126,Left Front government in West Bengal,1977,2011,1972–2026,Political,2,0,THIN,17341|17342
+127,EV127,Marichjhapi,1979,1979,1972–2026,Political,0,0,MISSING,
+128,EV128,Singur and Nandigram movements,2006,2008,1972–2026,Political,0,0,MISSING,
+129,EV129,Satyajit Ray and Bengali cinema,1955,1992,1947–1971,Cultural,3,0,THIN,22036|22037|22038
+130,EV130,Amartya Sen’s Nobel Prize,1998,1998,1972–2026,Economic,3,0,THIN,19193|19276|19280
+131,EV131,Constitution of Bangladesh,1972,1972,1972–2026,Political,34,0,OK,16223|19607|19627|19630|19719
+132,EV132,Famine of 1974,1974,1974,1972–2026,Economic,0,0,MISSING,
+133,EV133,Assassination of Sheikh Mujibur Rahman (15 August 1975),1975,1975,1972–2026,Political,14,0,THIN,26438|27563|27643|27681|28470
+134,EV134,Jail killing and 7 November 1975,1975,1975,1972–2026,Political,20,3,OK,13865|13898|13908|21917|21920
+135,EV135,Ziaur Rahman era,1975,1981,1972–2026,Political,48,0,OK,21918|23005|23036|23076|23332
+136,EV136,Ershad era and the 1990 uprising,1982,1990,1972–2026,Political,54,0,OK,19113|23333|25224|25894|25901
+137,EV137,1991 election and 1991 cyclone,1991,1991,1972–2026,Political,1,0,THIN,28808
+138,EV138,Ganges Water Treaty,1996,1996,1972–2026,Economic,7,1,THIN,22603|26603|28528|28532|28533
+139,EV139,Chittagong Hill Tracts Peace Accord,1997,1997,1972–2026,Political,9,12,THIN,25879|25933|25952|26540|28925
+140,EV140,International Mother Language Day (UNESCO),1999,1999,1972–2026,Cultural,11,0,THIN,26077|26553|26831|28937|28956
+141,EV141,Grameen Bank and Muhammad Yunus Nobel,2006,2006,1972–2026,Economic,49,0,OK,17644|18123|18535|18551|18552
+142,EV142,BDR mutiny,2009,2009,1972–2026,Political,2,0,THIN,29714|30282
+143,EV143,International Crimes Tribunal,2010,2016,1972–2026,Political,15,0,OK,26099|26308|26316|28226|28833
+144,EV144,Shahbag movement,2013,2013,1972–2026,Political,9,1,THIN,26211|27068|30032|30254|30288
+145,EV145,Rana Plaza collapse,2013,2013,1972–2026,Economic,1,0,THIN,30591
+146,EV146,Holey Artisan attack,2016,2016,1972–2026,Political,0,0,MISSING,
+147,EV147,Rohingya influx,2017,2017,1972–2026,Social,13,1,THIN,21341|26605|29725|29726|30234
+148,EV148,2018 quota reform and road-safety protests,2018,2018,1972–2026,Political,24,0,OK,29858|30032|30086|30095|30141
+149,EV149,Padma Bridge opened,2022,2022,1972–2026,Economic,2,0,THIN,30207|30655
+150,EV150,July 2024 uprising and fall of the Hasina government (5 August 2024),2024,2024,1972–2026,Political,15,0,OK,28847|30021|30069|30075|30096
+151,EV151,Interim government of Muhammad Yunus,2024,2026,1972–2026,Political,31,0,OK,19118|19122|25869|25876|29732
+152,EV152,February 2026 general election and July Charter referendum,2026,2026,1972–2026,Political,5,0,THIN,29733|29737|30164|30840|30868
+153,EV153,Mahasthan Brahmi inscription,-300,-201,Ancient (<600),Economic,5,1,THIN,323|327|344|430|446
+154,EV154,Punch-marked silver coinage,-400,-100,Ancient (<600),Economic,9,12,THIN,106|116|117|136|252
+155,EV155,Periplus and Gangetic maritime trade,1,100,Ancient (<600),Economic,5,9,THIN,548|552|583|592|596
+156,EV156,Ptolemy's account of Gangaridai,150,150,Ancient (<600),Cultural,19,0,OK,540|542|545|546|547
+157,EV157,Kushan coin circulation in Bengal,1,300,Ancient (<600),Economic,27,3,OK,534|553|554|555|556
+158,EV158,Samudragupta's eastern conquests and Samatata frontier,335,375,Ancient (<600),Political,5,2,THIN,632|636|637|638|727
+159,EV159,Faxian at Tamralipta,405,411,Ancient (<600),Religious,5,0,THIN,661|663|666|667|753
+160,EV160,Gupta land-grant copperplates of North Bengal (Damodarpur),443,543,Ancient (<600),Economic,6,0,THIN,664|696|697|755|757
+161,EV161,Vainyagupta's Gunaighar grant,507,507,Ancient (<600),Political,1,1,THIN,794
+162,EV162,"Independent Vanga kings (Gopachandra, Dharmaditya, Samacharadeva)",525,575,Ancient (<600),Political,5,1,THIN,745|768|769|775|821
+163,EV163,Tamralipta port,-300,700,Ancient (<600),Economic,17,25,OK,233|243|425|505|532
+164,EV164,Jainism in Pundravardhana,-400,600,Ancient (<600),Religious,5,4,THIN,218|240|644|658|809
+165,EV165,"Shashanka, Harshavardhana and the death of Rajyavardhana",605,606,Early medieval (600–1199),Political,35,1,OK,835|875|878|985|986
+166,EV166,Bhaskaravarman of Kamarupa and the Nidhanpur grant,600,650,Early medieval (600–1199),Political,8,0,THIN,783|1004|1021|1026|1027
+167,EV167,Khadga dynasty of Samatata,625,725,Early medieval (600–1199),Political,2,1,THIN,917|919
+168,EV168,Deva dynasty of Samatata (Mainamati),720,800,Early medieval (600–1199),Political,1,9,THIN,1263
+169,EV169,"Tripartite struggle (Pala, Pratihara, Rashtrakuta)",780,850,Early medieval (600–1199),Political,25,4,OK,1149|1150|1157|1159|1190
+170,EV170,Devapala's expansion,810,850,Early medieval (600–1199),Political,54,0,OK,1148|1162|1193|1234|1235
+171,EV171,Revival of Pala power under Mahipala I,988,1038,Early medieval (600–1199),Political,37,3,OK,1311|1551|1604|1669|1670
+172,EV172,Ramapala's recovery of Varendra,1077,1130,Early medieval (600–1199),Political,36,1,OK,1649|1683|1829|1953|2000
+173,EV173,Buddhist establishments of Mainamati and Shalban Vihara,700,1100,Early medieval (600–1199),Religious,10,11,THIN,912|921|922|928|1548
+174,EV174,Siddhacharyas and tantric Buddhism,800,1200,Early medieval (600–1199),Religious,24,2,OK,1315|1812|1852|1870|1872
+175,EV175,Jimutavahana's Dayabhaga,1100,1150,Early medieval (600–1199),Social,1,12,THIN,1898
+176,EV176,Kulinism under the Senas,1160,1206,Early medieval (600–1199),Social,9,26,THIN,2330|2349|2375|2502|2575
+177,EV177,"Sena court literature (Dhoyi, Umapatidhara, Halayudha)",1100,1206,Early medieval (600–1199),Cultural,6,0,THIN,2129|2196|2368|2436|2567
+178,EV178,Ballalasena's Danasagara and Adbhutasagara,1160,1179,Early medieval (600–1199),Religious,7,0,THIN,2367|2394|2416|2503|2576
+179,EV179,Iwaz Khalji and Lakhnauti,1212,1227,Medieval / Sultanate (1200–1499),Political,28,6,OK,2359|2722|2809|2875|2925
+180,EV180,Tughral Khan's revolt and Balban's campaign,1271,1282,Medieval / Sultanate (1200–1499),Political,16,1,OK,2691|2864|2871|2966|2968
+181,EV181,Ibn Battuta in Bengal,1346,1346,Medieval / Sultanate (1200–1499),Cultural,19,1,OK,2813|2831|2909|3099|3255
+182,EV182,Sikandar Shah,1358,1390,Medieval / Sultanate (1200–1499),Political,20,2,OK,2875|3430|3434|3435|3439
+183,EV183,Firuz Shah Tughluq's invasions (Ekdala),1353,1359,Medieval / Sultanate (1200–1499),Political,17,1,OK,3428|3431|3487|3496|3522
+184,EV184,Nur Qutb Alam and the Sufis of Pandua,1400,1415,Medieval / Sultanate (1200–1499),Religious,12,0,THIN,3733|3912|3918|3925|3931
+185,EV185,Fakhruddin Mubarak Shah at Sonargaon,1338,1349,Medieval / Sultanate (1200–1499),Political,16,10,OK,3242|3353|3362|3386|3461
+186,EV186,Barbak Shah and the Habshi guards,1459,1474,Medieval / Sultanate (1200–1499),Political,20,2,OK,3717|3744|3975|3977|3978
+187,EV187,Habshi rule,1487,1494,Medieval / Sultanate (1200–1499),Political,14,3,THIN,3591|3699|3744|3895|3977
+188,EV188,Maladhar Basu's Srikrishnavijaya,1473,1480,Medieval / Sultanate (1200–1499),Cultural,2,0,THIN,3273|4056
+189,EV189,Shrikrishnakirtan of Baru Chandidas,1300,1499,Medieval / Sultanate (1200–1499),Cultural,4,1,THIN,3274|3681|4034|4035
+190,EV190,Shah Muhammad Sagir's Yusuf-Zulekha,1389,1410,Medieval / Sultanate (1200–1499),Cultural,1,1,THIN,4305
+191,EV191,Ming embassies and Ma Huan's account,1405,1433,Medieval / Sultanate (1200–1499),Economic,7,1,THIN,3441|4137|4188|4189|4313
+192,EV192,Manasamangal of Vijay Gupta and Bipradas,1494,1495,Medieval / Sultanate (1200–1499),Religious,4,5,THIN,3680|4058|4059|4289
+193,EV193,Saptagram (Satgaon) port,1300,1600,Medieval / Sultanate (1200–1499),Economic,35,1,OK,3513|3514|3515|3516|3517
+194,EV194,Nasrat Shah's patronage of Bengali translation,1519,1533,Early modern / Mughal (1500–1699),Cultural,38,1,OK,3680|3980|4213|4331|4524
+195,EV195,Rupa and Sanatana Goswami and the Vrindavan Goswamis,1500,1560,Early modern / Mughal (1500–1699),Religious,10,0,THIN,3878|4047|4447|4450|4547
+196,EV196,Karrani dynasty,1564,1576,Early modern / Mughal (1500–1699),Political,31,1,OK,4149|4920|5073|5075|5076
+197,EV197,Todar Mal's revenue settlement,1582,1582,Early modern / Mughal (1500–1699),Economic,13,1,THIN,3848|4387|4391|4400|4415
+198,EV198,Ralph Fitch in Bengal,1586,1586,Early modern / Mughal (1500–1699),Economic,3,0,THIN,4785|4805|5513
+199,EV199,Man Singh's governorship,1594,1606,Early modern / Mughal (1500–1699),Political,28,0,OK,4360|4455|5517|5520|5548
+200,EV200,Krishnadas Kaviraj's Chaitanya Charitamrita,1560,1615,Early modern / Mughal (1500–1699),Religious,5,0,THIN,4551|4568|4630|4715|9643
+201,EV201,Kashiram Das's Mahabharata,1600,1650,Early modern / Mughal (1500–1699),Cultural,22,2,OK,4363|5527|5531|5532|5533
+202,EV202,Shah Shuja's governorship,1639,1660,Early modern / Mughal (1500–1699),Political,23,0,OK,4494|5685|5697|5706|5762
+203,EV203,Mir Jumla's governorship and Assam campaign,1660,1663,Early modern / Mughal (1500–1699),Political,14,0,THIN,4494|5678|5708|6028|6116
+204,EV204,Dutch at Chinsura,1653,1825,Early modern / Mughal (1500–1699),Economic,43,0,OK,4559|5921|5924|5938|6379
+205,EV205,French at Chandernagore,1673,1950,Early modern / Mughal (1500–1699),Economic,58,0,OK,4729|5922|6089|6403|6762
+206,EV206,François Bernier in Bengal,1660,1666,Early modern / Mughal (1500–1699),Cultural,3,0,THIN,4542|5730|7216
+207,EV207,Muslin trade of Dhaka,1600,1800,Early modern / Mughal (1500–1699),Economic,64,8,OK,4566|4992|5813|5940|5941
+208,EV208,Lalbagh Fort,1678,1688,Early modern / Mughal (1500–1699),Cultural,7,1,THIN,5353|6083|6144|7607|8883
+209,EV209,Shaista Khan's governorship,1664,1688,Early modern / Mughal (1500–1699),Political,16,2,OK,4494|5708|5710|5730|5848
+210,EV210,Azim-us-Shan and the Calcutta zamindari,1697,1712,Early modern / Mughal (1500–1699),Political,12,0,THIN,6225|6226|7531|9651|9705
+211,EV211,Introduction of tobacco,1500,1699,Early modern / Mughal (1500–1699),Economic,3,5,THIN,3684|4483|7220
+212,EV212,Farrukhsiyar's farman to the Company,1717,1717,18th c.,Economic,2,0,THIN,9984|9997
+213,EV213,House of Jagat Seth,1717,1764,18th c.,Economic,35,0,OK,5970|6575|6576|6762|7090
+214,EV214,Bharatchandra's Annadamangal,1752,1752,18th c.,Cultural,34,1,OK,5829|6428|6492|6531|6545
+215,EV215,Ramprasad Sen and Shakta padavali,1718,1775,18th c.,Religious,21,0,OK,6532|6533|6534|6535|6536
+216,EV216,Krishnachandra of Nadia,1728,1782,18th c.,Cultural,12,3,THIN,6446|6550|7209|7869|8553
+217,EV217,Siraj-ud-Daulah takes Calcutta (Black Hole),1756,1756,18th c.,Political,2,0,THIN,9414|10096
+218,EV218,Dual government,1765,1772,18th c.,Political,8,0,THIN,6769|7259|7540|7541|8136
+219,EV219,Muhammad Reza Khan as naib diwan,1765,1772,18th c.,Political,17,0,OK,7011|7117|7255|7256|7257
+220,EV220,Quinquennial settlement,1772,1777,18th c.,Economic,6,3,THIN,7281|8441|10291|12456|12462
+221,EV221,Supreme Court at Calcutta,1774,1774,18th c.,Political,24,16,OK,6897|6898|6901|6907|6909
+222,EV222,Trial and execution of Nandakumar,1775,1775,18th c.,Political,18,0,OK,6517|6518|6519|6520|6521
+223,EV223,Rani Bhabani of Natore,1748,1802,18th c.,Political,8,0,THIN,6445|6486|6498|6645|6704
+224,EV224,Calcutta Madrasa,1780,1780,18th c.,Cultural,5,6,THIN,10329|10330|10930|10954|15556
+225,EV225,"Bengali printing types (Wilkins, Panchanan Karmakar)",1778,1778,18th c.,Cultural,10,2,THIN,6062|6261|6494|6516|7138
+226,EV226,Decennial settlement,1790,1793,18th c.,Economic,6,0,THIN,6682|6705|10382|10383|10405
+227,EV227,Cornwallis Code,1793,1793,18th c.,Political,50,0,OK,6585|6672|6687|6706|6710
+228,EV228,"First Bengali newspapers (Samachar Darpan, Digdarshan)",1818,1818,19th c.,Cultural,3,0,THIN,10541|11138|12321
+229,EV229,Sambad Kaumudi,1821,1821,19th c.,Cultural,2,0,THIN,11133|14230
+230,EV230,Sanskrit College founded,1824,1824,19th c.,Cultural,41,1,OK,10543|10548|10752|11581|14335
+231,EV231,Dharma Sabha,1830,1830,19th c.,Religious,12,0,THIN,10545|10585|10586|10726|10766
+232,EV232,Tattvabodhini Sabha and Patrika,1839,1843,19th c.,Religious,21,0,OK,10703|10736|10737|10743|10744
+233,EV233,Dhaka College founded,1841,1841,19th c.,Cultural,6,0,THIN,12912|14138|16641|26931|27056
+234,EV234,Abolition of slavery in British India,1843,1843,19th c.,Social,9,0,THIN,8659|8662|8679|10839|10908
+235,EV235,Bethune School and women's education,1849,1849,19th c.,Social,58,0,OK,10746|10767|11173|11440|11530
+236,EV236,British Indian Association,1851,1851,19th c.,Political,1,0,THIN,17803
+237,EV237,Wood's Despatch,1854,1854,19th c.,Cultural,0,0,MISSING,
+238,EV238,Campaign against Kulin polygamy,1855,1873,19th c.,Social,36,2,OK,8659|8679|10754|11479|11480
+239,EV239,Mohammedan Literary Society (Abdul Latif),1863,1863,19th c.,Social,9,0,THIN,10829|13027|13322|14010|14018
+240,EV240,Brahmo Samaj of India (Keshab Chandra Sen),1866,1866,19th c.,Religious,46,0,OK,7140|10785|11158|11167|11170
+241,EV241,Hindu Mela,1867,1867,19th c.,Cultural,12,0,THIN,11216|14465|14466|14470|14476
+242,EV242,Public theatre in Calcutta (National Theatre),1872,1872,19th c.,Cultural,11,0,THIN,14465|17000|17004|17010|17021
+243,EV243,First census of Bengal,1872,1872,19th c.,Social,14,4,THIN,12274|12292|17203|21241|26987
+244,EV244,Indian Association (Surendranath Banerjee),1876,1876,19th c.,Political,13,0,THIN,10550|11949|11951|12606|14240
+245,EV245,Central National Mohammedan Association (Ameer Ali),1877,1877,19th c.,Political,11,0,THIN,14009|14241|14245|14250|15687
+246,EV246,Sadharan Brahmo Samaj,1878,1878,19th c.,Religious,8,0,THIN,11196|11567|11570|14453|17061
+247,EV247,Ramakrishna Paramahamsa,1836,1886,19th c.,Religious,50,5,OK,9602|10030|10546|10559|10560
+248,EV248,Mir Mosharraf Hossain's Bishad Sindhu,1885,1891,19th c.,Cultural,7,1,THIN,12002|12096|12097|13274|13275
+249,EV249,Age of Consent Act,1891,1891,19th c.,Social,1,0,THIN,11522
+250,EV250,Ramakrishna Mission,1897,1897,19th c.,Religious,5,4,THIN,11696|16227|17239|17240|17242
+251,EV251,Anushilan Samiti and Jugantar,1902,1930,20th c. to 1947,Political,5,0,THIN,17709|26285|26576|26834|26835
+252,EV252,Haraprasad Shastri's discovery of the Charyapada,1907,1916,20th c. to 1947,Cultural,12,2,THIN,11783|11890|13236|13459|14427
+253,EV253,Morley–Minto reforms and separate electorates,1909,1909,20th c. to 1947,Political,6,0,THIN,20294|22584|22585|25353|27209
+254,EV254,Begum Rokeya and the Sakhawat Memorial School,1911,1932,20th c. to 1947,Social,29,0,OK,12914|12915|12936|12969|12971
+255,EV255,Sabuj Patra,1914,1927,20th c. to 1947,Cultural,3,0,THIN,13436|13437|20112
+256,EV256,Saogat,1918,1950,20th c. to 1947,Cultural,5,0,THIN,18818|25705|25766|25769|27838
+257,EV257,Khilafat and Non-cooperation movements,1919,1924,20th c. to 1947,Political,56,9,OK,13020|13142|13150|13151|13774
+258,EV258,Maimansingha Gitika published,1923,1932,20th c. to 1947,Cultural,7,2,THIN,19479|24217|24224|24247|24260
+259,EV259,Muslim Sahitya Samaj and the Freedom of Intellect movement,1926,1938,20th c. to 1947,Cultural,8,0,THIN,13336|22188|22189|22193|22194
+260,EV260,Child Marriage Restraint (Sarda) Act,1929,1929,20th c. to 1947,Social,3,0,THIN,19677|27314|30646
+261,EV261,Civil disobedience movement,1930,1934,20th c. to 1947,Political,13,0,THIN,17672|17674|17675|17679|19442
+262,EV262,Communal Award,1932,1932,20th c. to 1947,Political,5,0,THIN,19582|25345|25357|27112|27360
+263,EV263,Government of India Act 1935,1935,1937,20th c. to 1947,Political,17,1,OK,16823|16826|27108|27169|27186
+264,EV264,Debt settlement boards (Bengal Agricultural Debtors Act),1935,1943,20th c. to 1947,Economic,5,0,THIN,18167|18183|18188|22962|27491
+265,EV265,Tanka movement of the Hajong,1937,1950,20th c. to 1947,Economic,16,2,OK,19093|19094|19096|19098|19099
+266,EV266,Awami Muslim League founded,1949,1949,1947–1971,Political,14,0,THIN,18189|22565|22573|22580|23248
+267,EV267,Abolition of zamindari (State Acquisition and Tenancy Act),1950,1951,1947–1971,Economic,19,0,OK,16855|18391|18971|19145|20557
+268,EV268,Constitution of Pakistan 1956,1956,1956,1947–1971,Political,2,0,THIN,27879|27977
+269,EV269,Kagmari conference,1957,1957,1947–1971,Political,2,0,THIN,18824|27907
+270,EV270,Muslim Family Laws Ordinance,1961,1961,1947–1971,Social,3,0,THIN,27413|27957|27966
+271,EV271,Tagore centenary and Chhayanaut,1961,1961,1947–1971,Cultural,5,0,THIN,20153|20237|27954|30175|30255
+272,EV272,Education movement of 1962,1962,1962,1947–1971,Political,1,0,THIN,27992
+273,EV273,Ban on Rabindra Sangeet in Pakistani media,1967,1967,1947–1971,Cultural,15,0,OK,17102|20113|20114|20115|20124
+274,EV274,Bangladesh Mahila Parishad,1970,2026,1947–1971,Social,39,0,OK,20014|20274|20275|20277|21176
+275,EV275,Nationalisation of industries and banks,1972,1975,1972–2026,Economic,40,0,OK,17603|17616|17631|18194|18265
+276,EV276,BRAC founded,1972,1972,1972–2026,Economic,40,0,OK,17638|17644|17645|17646|18554
+277,EV277,Fourth Amendment and BAKSAL,1975,1975,1972–2026,Political,26,0,OK,20310|21912|26173|26174|26175
+278,EV278,Rise of the garment industry,1978,2026,1972–2026,Economic,82,0,OK,14155|19771|19846|19876|19901
+279,EV279,Dowry Prohibition Act,1980,1980,1972–2026,Social,5,0,THIN,20282|27413|27965|28614|28617
+280,EV280,Expansion of microcredit,1983,2026,1972–2026,Economic,45,2,OK,16880|17451|17455|17643|17659
+281,EV281,Islam as state religion (Eighth Amendment),1988,1988,1972–2026,Religious,9,0,THIN,21310|21337|21342|21383|23333
+282,EV282,Caretaker government system,1996,2011,1972–2026,Political,77,4,OK,13153|13156|13157|13158|13162
+283,EV283,Military-backed caretaker government (1/11),2007,2008,1972–2026,Political,8,0,THIN,30001|30436|30440|30442|30444
+284,EV284,Hefazat-e-Islam movement,2013,2013,1972–2026,Religious,11,1,THIN,26852|30100|30193|30226|30306
+285,EV285,Trinamool government in West Bengal,2011,2026,1972–2026,Political,5,1,THIN,20259|20280|23279|27405|30734

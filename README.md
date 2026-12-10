@@ -112,6 +112,8 @@ The annotations, the compilation and the notebook are released under **CC BY-SA 
 
 ## Contact
 
-Nafees Al Mahadi, International University of Business Agriculture and Technology (IUBAT), Dhaka, Bangladesh. nafeesalmahadi007@gmail.com
+Nafees Al Mahadi, International University of Business Agriculture and Technology (IUBAT), Dhaka, Bangladesh. \
+E-mail: nafeesalmahadi007@gmail.com \
+Portfolio: https://nafeesalmahadi.github.io/
 
 The dataset is also available on Kaggle: https://www.kaggle.com/datasets/nafeesalmahadi/sonarbangla-takg/

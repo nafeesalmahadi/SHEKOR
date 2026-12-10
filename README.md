@@ -18,7 +18,7 @@ This repository holds the dataset, the knowledge graph and the full ArcoBengalNA
 | Eras | Ancient (<600) · Early medieval · Medieval · Early modern · 18th c. · 19th c. · 20th c. · 21st c. |
 | TAKG | 1,214 nodes (8 types), 55,069 temporal edges, 285 curated events |
 | Entity spans | 61,245 (BIO tags in `SHEKOR_ner_bio.jsonl`) |
-| Human audit | 500 sentences labelled by two annotators (`SHEKOR_annotation_sample_500.csv`) |
+| Annotation | 500 sentences labelled by two annotators (`SHEKOR_annotation_sample_500.csv`) |
 
 ## Repository layout
 
